@@ -1,0 +1,40 @@
+{
+  "items": [
+    {"id":"P01","name":"Paneer Tikka","category":"Starters","price":220,"modifiers":{"spice":["regular","extra"],"sugar":[]},"aliases":{"en":["paneer tikka","panir tikka"],"hi":["पनीर टिक्का"],"mr":["पनीर टिक्का"]}},
+    {"id":"S01","name":"Veg Samosa","category":"Starters","price":60,"modifiers":{"spice":["regular","extra"],"sugar":[]},"aliases":{"en":["veg samosa","samosa"],"hi":["समोसा"],"mr":["समोसा"]}},
+    {"id":"S02","name":"Chicken Tikka","category":"Starters","price":260,"modifiers":{"spice":["regular","extra"],"sugar":[]},"aliases":{"en":["chicken tikka"],"hi":["चिकन टिक्का"],"mr":["चिकन टिक्का"]}},
+    {"id":"S03","name":"Aloo Tikki","category":"Starters","price":90,"modifiers":{"spice":["regular","extra"],"sugar":[]},"aliases":{"en":["aloo tikki","tikki"],"hi":["आलू टिक्की"],"mr":["आलू टिक्की"]}},
+    {"id":"S04","name":"Veg Spring Roll","category":"Starters","price":140,"modifiers":{"spice":["regular","extra"],"sugar":[]},"aliases":{"en":["spring roll"],"hi":["स्प्रिंग रोल"],"mr":["स्प्रिंग रोल"]}},
+    {"id":"S05","name":"Hara Bhara Kebab","category":"Starters","price":180,"modifiers":{"spice":["regular","extra"],"sugar":[]},"aliases":{"en":["hara bhara kebab","kebab"],"hi":["हरा भरा कबाब"],"mr":["हरा भरा कबाब"]}},
+    {"id":"M01","name":"Dal Makhani","category":"Mains","price":240,"modifiers":{"spice":["regular","extra"],"sugar":[]},"aliases":{"en":["dal makhani","daal makhani"],"hi":["दाल मखनी"],"mr":["दाल मखनी"]}},
+    {"id":"M02","name":"Paneer Butter Masala","category":"Mains","price":280,"modifiers":{"spice":["regular","extra"],"sugar":[]},"aliases":{"en":["paneer butter masala","butter paneer"],"hi":["पनीर बटर मसाला"],"mr":["पनीर बटर मसाला"]}},
+    {"id":"M03","name":"Chicken Curry","category":"Mains","price":300,"modifiers":{"spice":["regular","extra"],"sugar":[]},"aliases":{"en":["chicken curry"],"hi":["चिकन करी"],"mr":["चिकन करी"]}},
+    {"id":"M04","name":"Chole Bhature","category":"Mains","price":160,"modifiers":{"spice":["regular","extra"],"sugar":[]},"aliases":{"en":["chole bhature","chole"],"hi":["छोले भटूरे"],"mr":["छोले भटोरे"]}},
+    {"id":"M05","name":"Veg Biryani","category":"Mains","price":240,"modifiers":{"spice":["regular","extra"],"sugar":[]},"aliases":{"en":["veg biryani"],"hi":["वेज बिरयानी"],"mr":["व्हेज बिर्याणी"]}},
+    {"id":"M06","name":"Chicken Biryani","category":"Mains","price":300,"modifiers":{"spice":["regular","extra"],"sugar":[]},"aliases":{"en":["chicken biryani","biryani"],"hi":["चिकन बिरयानी"],"mr":["चिकन बिर्याणी"]}},
+    {"id":"M07","name":"Palak Paneer","category":"Mains","price":260,"modifiers":{"spice":["regular","extra"],"sugar":[]},"aliases":{"en":["palak paneer"],"hi":["पालक पनीर"],"mr":["पालक पनीर"]}},
+    {"id":"M08","name":"Kadhai Veg","category":"Mains","price":250,"modifiers":{"spice":["regular","extra"],"sugar":[]},"aliases":{"en":["kadhai veg","kadai veg"],"hi":["कढ़ाई वेज"],"mr":["कढई व्हेज"]}},
+    {"id":"M09","name":"Egg Curry","category":"Mains","price":200,"modifiers":{"spice":["regular","extra"],"sugar":[]},"aliases":{"en":["egg curry"],"hi":["अंडा करी"],"mr":["अंडा करी"]}},
+    {"id":"M10","name":"Misal Pav","category":"Mains","price":120,"modifiers":{"spice":["regular","extra"],"sugar":[]},"aliases":{"en":["misal pav","misal"],"hi":["मिसल पाव"],"mr":["मिसळ पाव"]}},
+    {"id":"B01","name":"Butter Naan","category":"Breads","price":60,"modifiers":{"spice":[],"sugar":[]},"aliases":{"en":["butter naan","naan"],"hi":["बटर नान","नान"],"mr":["बटर नान"]}},
+    {"id":"B02","name":"Tandoori Roti","category":"Breads","price":25,"modifiers":{"spice":[],"sugar":[]},"aliases":{"en":["tandoori roti","roti"],"hi":["तंदूरी रोटी"],"mr":["तंदूरी रोटी"]}},
+    {"id":"B03","name":"Garlic Naan","category":"Breads","price":70,"modifiers":{"spice":[],"sugar":[]},"aliases":{"en":["garlic naan"],"hi":["गार्लिक नान"],"mr":["गार्लिक नान"]}},
+    {"id":"B04","name":"Lachha Paratha","category":"Breads","price":50,"modifiers":{"spice":[],"sugar":[]},"aliases":{"en":["lachha paratha","paratha"],"hi":["लच्छा पराठा"],"mr":["लच्छा पराठा"]}},
+    {"id":"B05","name":"Missi Roti","category":"Breads","price":45,"modifiers":{"spice":[],"sugar":[]},"aliases":{"en":["missi roti"],"hi":["मिस्सी रोटी"],"mr":["मिसी रोटी"]}},
+    {"id":"D01","name":"Masala Chai","category":"Drinks","price":30,"modifiers":{"spice":[],"sugar":["regular","less"]},"aliases":{"en":["masala chai","chai"],"hi":["मसाला चाय","चाय"],"mr":["मसाला चहा","चहा"]}},
+    {"id":"D02","name":"Cold Coffee","category":"Drinks","price":120,"modifiers":{"spice":[],"sugar":["regular","less"]},"aliases":{"en":["cold coffee"],"hi":["कोल्ड कॉफी"],"mr":["कोल्ड कॉफी"]}},
+    {"id":"D03","name":"Sweet Lassi","category":"Drinks","price":80,"modifiers":{"spice":[],"sugar":["regular","less"]},"aliases":{"en":["sweet lassi","lassi"],"hi":["मीठी लस्सी"],"mr":["गोड लस्सी"]}},
+    {"id":"D04","name":"Fresh Lime Soda","category":"Drinks","price":70,"modifiers":{"spice":[],"sugar":["regular","less"]},"aliases":{"en":["lime soda","fresh lime soda"],"hi":["नींबू सोडा"],"mr":["लिंबू सोडा"]}},
+    {"id":"D05","name":"Mango Lassi","category":"Drinks","price":110,"modifiers":{"spice":[],"sugar":["regular","less"]},"aliases":{"en":["mango lassi"],"hi":["आम लस्सी"],"mr":["आंबा लस्सी"]}},
+    {"id":"DS01","name":"Gulab Jamun","category":"Desserts","price":80,"modifiers":{"spice":[],"sugar":["regular","less"]},"aliases":{"en":["gulab jamun","jamun"],"hi":["गुलाब जामुन"],"mr":["गुलाब जामुन"]}},
+    {"id":"DS02","name":"Rasmalai","category":"Desserts","price":110,"modifiers":{"spice":[],"sugar":["regular","less"]},"aliases":{"en":["rasmalai"],"hi":["रसमलाई"],"mr":["रसमलाई"]}},
+    {"id":"DS03","name":"Kulfi","category":"Desserts","price":90,"modifiers":{"spice":[],"sugar":["regular","less"]},"aliases":{"en":["kulfi"],"hi":["कुल्फी"],"mr":["कुल्फी"]}},
+    {"id":"DS04","name":"Shrikhand","category":"Desserts","price":100,"modifiers":{"spice":[],"sugar":["regular","less"]},"aliases":{"en":["shrikhand"],"hi":["श्रीखंड"],"mr":["श्रीखंड"]}}
+  ],
+  "stock": [
+    {"id":"K1","name":"Paneer","unit":"kg","reorder":2,"aliases":{"en":["paneer"],"hi":["पनीर"],"mr":["पनीर"]}},
+    {"id":"K2","name":"Atta","unit":"kg","reorder":5,"aliases":{"en":["atta","flour"],"hi":["आटा"],"mr":["पीठ"]}},
+    {"id":"K3","name":"Milk","unit":"litre","reorder":10,"aliases":{"en":["milk"],"hi":["दूध"],"mr":["दूध"]}},
+    {"id":"K4","name":"Tea leaves","unit":"kg","reorder":1,"aliases":{"en":["tea leaves","chai patti"],"hi":["चाय पत्ती"],"mr":["चहा पत्ती"]}}
+  ]
+}
