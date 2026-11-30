@@ -12,3 +12,14 @@
    ```
 
 3. Open your browser and go to: `http://localhost:3000`
+
+
+
+   ## Running with Docker Compose (Recommended)
+
+1. Start the application:
+   ```bash
+   docker compose up --build
+   ```
+
+2. Open your browser and go to: `http://localhost:3000`
